@@ -1,0 +1,16 @@
+# Environment — содержит токены и пароли
+.env
+
+# Данные (не код)
+sent_sms.json
+sms_status.json
+sms_monitor.log
+
+# Python окружение
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# uv
+.python-version
